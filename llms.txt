@@ -1,0 +1,81 @@
+# Cognitive Atlas — Foundation (E1) & Emergence (E2) Research Programme (v1.0, 2027-01-01)
+
+> Author: Fabien Déchery (ORCID: 0009-0004-3609-4683, Cognitive Atlas, France)
+> License: Manuscripts CC BY-NC-ND 4.0 (aligned with HAL); Lean 4 code & datasets MIT.
+> Scope: 21 core articles — Foundation Programme (E1-I..VI, 6 articles) and Emergence Programme (E2-0..XIV, 15 articles).
+> Lexical note: TLSA vocabulary (G, D, Pi) is used in E1 and the Overview; all E2 papers use standard mathematical physics only.
+
+## Companion Repositories
+- Papers & Overview (CC BY-NC-ND 4.0): https://github.com/Cognitive-Atlas/tetralogy-papers
+- Lean 4 Zero-Mathlib Core (MIT, 20/21 articles, 459 #print axioms, 0 sorry): https://github.com/Cognitive-Atlas/tetralogy-lean4
+- Lean 4 Yang-Mills Mass Gap (MIT, E2-VI-A, 61 Mathlib modules, 142 #print axioms, 11 isolated custom axioms, 0 sorry): https://github.com/Cognitive-Atlas/yang-mills-mass-gap-lean4
+- Nuclear Soliton Chart & Open Solvers (MIT, 706-ee + 140-odd BTIR_280 v4): https://github.com/Cognitive-Atlas/nuclear-soliton-chart
+
+## Programme Overview PDF
+- [Programme_Overview_E1_E2.pdf](Programme_Overview_E1_E2.pdf): Complete reading guide to E1 (6 articles) and E2 (15 articles).
+- [programme_index.json](programme_index.json): Machine-readable metadata, SHA-256 checksums, HAL URLs, and Lean 4 pointers.
+
+## Articles (Generic HAL URLs + Direct PDFs)
+- **E1-I** — *The Objectivity Triad — A Structural Replacement for the Classical Template* | HAL: https://hal.science/hal-05854378 | [PDF](papers/E1/E1-I/E1-I_Objectivity_Triad.pdf) | Lean 4: `E1_Foundations/articles/E1_I_ObjectivityTriad` (26 `#ax`)
+  - Core result: Replaces the post-Bell classical template with three mutually constraining axioms (Non-Separability, Representation Invariance, Manifestational Objectivity).
+  - Open frontier: Dynamical mechanism for localization deferred to E1-II; operational QFT axioms to E1-III.
+- **E1-II** — *From Robustness to Stabilization: Why the Physical World Requires Nonlinear Dynamics* | HAL: https://hal.science/hal-05854377 | [PDF](papers/E1/E1-II/E1-II_Structural_Stability.pdf) | Lean 4: `E1_Foundations/articles/E1_II_StructuralStability` (27 `#ax`)
+  - Core result: Proves via the RAGE scattering theorem that linear wave equations on unbounded R^d cannot sustain localized robust structures, selecting nonlinear self-trapping.
+  - Open frontier: Explicit 23-family classification deferred to E2-0; smooth 3+1D Double Solution to E1-VI.
+- **E1-III** — *Ontological Constraints on Epistemic Syntax: How Bounded Physical Access Shapes Quantum and Relativistic Axioms* | HAL: https://hal.science/hal-05854375 | [PDF](papers/E1/E1-III/E1-III_Wightman_From_Axioms.pdf) | Lean 4: `E1_Foundations/articles/E1_III_ProbeAxioms` (31 `#ax`)
+  - Core result: Organizes six descriptive registers into a partial order and constrains 14 core quantum and relativistic properties (Wightman W1-W6, Haag-Kastler nets) from bounded probe access.
+  - Open frontier: Explicitly separates operational syntax closure from dynamical postulates (curvature, Yang-Mills gap).
+- **E1-IV** — *Screening as Syntactic Limitation: Nine Puzzles of Quantum Mechanics from a Single Hilbert-Space Constraint* | HAL: https://hal.science/hal-05855760 | [PDF](papers/E1/E1-IV/E1-IV_Screening_Nine_Phenomena.pdf) | Lean 4: `E1_Foundations/articles/E1_IV_Screening` (24 `#ax`)
+  - Core result: Formalizes spectral screening Pi: G -> D, deriving Hilbert-space linearity as an operational theorem and mapping nine foundational quantum puzzles to syntactic limitation.
+  - Open frontier: Quantitative proper-time truncation anatomy developed in E2-VIII.
+- **E1-V** — *The Incompatibility of Quantum and Gravitational Formalisms: Why Quantum Gravity is a Category Error* | HAL: https://hal.science/hal-05857958 | [PDF](papers/E1/E1-V/E1-V_QG_Category_Error.pdf) | Lean 4: `E1_Foundations/articles/E1_V_QGCategoryError` (18 `#ax`)
+  - Core result: Diagnoses non-perturbative closed-bulk operator quantization of the metric as a category error, separating mode-resolved Hilbert screening from collective metric transmission and predicting zero leading-order photon dispersion (xi_1 = xi_2 = 0).
+  - Open frontier: Consistent with perturbative fixed-background O(hbar G) EFT; macroscopic gravity dynamics lie outside E1.
+- **E1-VI** — *A Solitonic Architecture for de Broglie's Double Solution: The Self-Consistent Soliton as Physical u-Wave* | HAL: https://hal.science/hal-05858028 | [PDF](papers/E1/E1-VI/E1-VI_Double_Solution.pdf) | Lean 4: `E1_Foundations/articles/E1_VI_DoubleSolution` (21 `#ax`)
+  - Core result: Constructs de Broglie's Double Solution in smooth C^infty UV-bounded (3+1)D Soler and Skyrme models (Phase Harmony, virial mass-gap identity, BdG stability; 9/11 criteria demonstrated).
+  - Open frontier: (3+1)D Born equilibration and nonlocal Bell violation (S > 2) remain open.
+- **E2-0** — *Structural Stabilization and Spectral Truncation in Nonlinear Wave Models* | HAL: https://hal.science/hal-05787457 | [PDF](papers/E2/E2-0/E2-0_Structural_Stabilization.pdf) | [SM](papers/E2/E2-0/E2-0_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_0_StructuralStabilization` (14 `#ax`)
+  - Core result: Establishes the analytic (1+1)D Soler spectral-truncation theorem (separating frozen H_op from BdG L_+-) and classifies 23 relativistic field-theory families.
+  - Open frontier: Extension from (1+1)D proof-of-concept to (3+1)D baryons handled in E2-I..IV.
+- **E2-I** — *Spectral Emergence from Topological Solitons: A Unified Equivariant Quantization Framework for Flavor and Isospin Multiplets* | HAL: https://hal.science/hal-05751208 | [PDF](papers/E2/E2-I/E2-I_Spectral_Emergence.pdf) | [SM](papers/E2/E2-I/E2-I_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_I_SpectralEmergence` (14 `#ax`)
+  - Core result: Applies chi_FR-equivariant quantization on moduli spaces M_B (B = 1..4), identifies global U(1)_EM with the Hopf fibration (Q = I_3 + B/2), and derives WZW zero-triality.
+  - Open frontier: Moduli topology filters global multiplets; local gauge dynamics derived in E2-V.
+- **E2-II** — *Emergent Chirality from Radiative Pseudoscalar Generation in Nonlinear Spinor Solitons* | HAL: https://hal.science/hal-05751216 | [PDF](papers/E2/E2-II/E2-II_Emergent_Chirality.pdf) | [SM](papers/E2/E2-II/E2-II_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_II_EmergentChirality` (12 `#ax`)
+  - Core result: Proves vanishing Callias index in even Soler wells via Prufer angles and demonstrates radiative O(2) chiral-circle generation in large-N NJL_2.
+  - Open frontier: 3+1D chiral soliton observables computed in E2-III.
+- **E2-III** — *Baryon Observables as Projections of a Single Heat Kernel* | HAL: https://hal.science/hal-05751221 | [PDF](papers/E2/E2-III/E2-III_Baryon_Observables.pdf) | [SM](papers/E2/E2-III/E2-III_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_III_BaryonObservables` (11 `#ax`)
+  - Core result: Computes B = 1 baryon observables from the full Dirac heat kernel on canonical purely fermionic Phi_sol(362) (E_stat = 0, Lambda_QCD only: M_N^CM = 967.74 MeV, r_M^p = 0.849 fm).
+  - Open frontier: Exposes ordered UV-to-IR deficit hierarchy analyzed further in E2-VIII.
+- **E2-IV** — *Self-Consistency of the Chiral Soliton: The Heat Kernel Constrains the Lagrangian* | HAL: https://hal.science/hal-05787614 | [PDF](papers/E2/E2-IV/E2-IV_Self_Consistency.pdf) | [SM](papers/E2/E2-IV/E2-IV_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_IV_SelfConsistency` (10 `#ax`)
+  - Core result: Solves the inverse spectral problem on Phi_sol(362): 6/6 full-sea Anderson Type-II convergence to a unique fixed point (max d_L2 = 2.68e-4) and full 10/10 SVD quotient rank (kappa = 8,069).
+  - Open frontier: Physical-m_pi vector-meson stabilization remains an open multi-body frontier.
+- **E2-V** — *From Spectrum to Action: How the Heat Kernel Generates the Standard Model* | HAL: https://hal.science/hal-05793301 | [PDF](papers/E2/E2-V/E2-V_Emergent_Lagrangian.pdf) | [SM](papers/E2/E2-V/E2-V_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_V_EmergentLagrangian` (13 `#ax`)
+  - Core result: Constructs the double spectral action over moduli space and proper time, deriving A_F = C + H + M_3(C) (KO-dimension 6, N_c = 3 input), e_PT(4pi^2) = 6.4143, and WZW Gamma = 3.
+  - Open frontier: Three-stage Higgs mass audit is conditional on singlet portal lambda_Hsigma*.
+- **E2-VI-A** — *Spectral Mass Gap in Self-Consistent Soliton Backgrounds: Emergence, Classification and Spectral Truncation* | HAL: https://hal.science/hal-05793310 | [PDF](papers/E2/E2-VI-A/E2-VI_Mass_Gap.pdf) | [SM](papers/E2/E2-VI-A/E2-VI_SM.pdf) | [SM](papers/E2/E2-VI-A/E2-VI_SM2_Lean.pdf) | Lean 4: `SpectralGap` (142 `#ax`)
+  - Core result: Proves an unconditional soliton valence gap (Theorem 1), a conditional 4D Wightman Yang-Mills mass-gap theorem under isolated IR hypotheses (H_cont, H_vec, H_ps) (Theorem 2), and an 8/8 model taxonomy (61 Mathlib Lean 4 modules, 11 isolated custom axioms, 0 sorry).
+  - Open frontier: Unconditional continuum Yang-Mills closure of (H_cont, H_vec, H_ps) remains explicitly open.
+- **E2-VII** — *Nucleon and Antinucleon Identity and Asymmetry from Emergent Isorotation: CPT Spectral Anatomy of the Chiral Soliton* | HAL: https://hal.science/hal-05793312 | [PDF](papers/E2/E2-VII/E2-VII_Nucleon_Identity.pdf) | [SM](papers/E2/E2-VII/E2-VII_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_VII_NucleonIdentity` (11 `#ax`)
+  - Core result: Derives proton stability on canonical Phi_sol(362) (delta M_total = +0.263 MeV > 0, tau_beta = 1020.8 s) and proves exact 6-channel unitary B(-1,+1) CPT involution (r = 1.000000).
+  - Open frontier: Cottingham electromagnetic shift uses external central input (-0.76 MeV).
+- **E2-VIII** — *Spectral Truncation Anatomy of the Heat Kernel: From One-Body Projections to Multi-Body Spectral Content* | HAL: https://hal.science/hal-05841411 | [PDF](papers/E2/E2-VIII/E2-VIII_Spectral_Truncation_Anatomy.pdf) | [SM](papers/E2/E2-VIII/E2-VIII_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_VIII_ScreeningAnatomy` (10 `#ax`)
+  - Core result: Establishes statistically significant UV->IR proper-time ordering on Phi_sol(362) (rho_9 = +0.717, rho_10,+B = +0.794, p = 0.006), a strictly positive-definite 8-mode sea-dressed Hessian (0 tachyons), and exact Wigner-Eckart O(Omega^0) = 0 separation.
+  - Open frontier: Multi-body Class C/D mesonic corrections deferred to Act V.
+- **E2-IX** — *From Yang--Mills Gradient Flow to Chiral Solitons: Koopman Linearization and Multi-Scale Spectral Emergence* | HAL: https://hal.science/hal-05900992 | [PDF](papers/E2/E2-IX/E2-IX_YM_Unification.pdf) | [SM](papers/E2/E2-IX/E2-IX_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_IX_YMUnification` (20 `#ax`)
+  - Core result: Lifts K(tau) onto pure N_f = 0 Yang-Mills gradient flow (b_2 ~ S_YM, nonlocal BPST f_pi = 93.82 MeV, variational concavity d_QMC = 0) and introduces contractive Koopman-Gutzwiller linearization.
+  - Open frontier: Full non-perturbative multi-instanton liquid beyond Q = 2 remains open.
+- **E2-X** — *Multi-Baryon Solitons: Atiyah--Hitchin Moduli, Nucleon--Nucleon Dynamics, and Dense Nuclear Matter* | HAL: https://hal.science/hal-05900993 | [PDF](papers/E2/E2-X/E2-X_Multi_Baryon.pdf) | [SM](papers/E2/E2-X/E2-X_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_X_MultiBaryon` (39 `#ax`)
+  - Core result: Propagates locked zero-fit BTIR_280 v4 across B = 2..4 (E_d = -3.487 MeV, 9-ch PWA93 MAE 3.50/4.78 deg, 4He = -35.744 MeV), exact-Sigma_S saturation (0.1518/-16.17/275.9), HK crossing n_1/2 = 0.239 fm^-3, and causal TOV EOS (R_1.4 = 12.21 km, M_max = 2.350 M_sun).
+  - Open frontier: Residual B=1 truncation on E_d/a_s and explicit 3N SRG for 3H/4He.
+- **E2-XI** — *Global Nuclear Structure from a Single-Scale Chiral-Soliton Interaction* | HAL: https://hal.science/hal-05900994 | [PDF](papers/E2/E2-XI/E2-XI_Nuclear_Structure.pdf) | [SM](papers/E2/E2-XI/E2-XI_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_XI_NuclearStructure` (47 `#ax`)
+  - Core result: Computes a 706 even-even + 116 odd-A + 24 odd-odd 2D Dirac-HFB chart on locked BTIR_280 v4 (RMSE B_tot = 6.68 MeV, B/A = 114.0 keV/A [22.5 for A>=220], r_ch = 0.0406 fm, 8/8 blind ph-RPA GS, 3D 240Pu fission +7.56 MeV); paired with open dataset nuclear-soliton-chart.
+  - Open frontier: Light nuclei (12 <= A < 60), 56/78Ni softness, and 26O drip line.
+- **E2-XII** — *Point-Like Leptons and Solitonic Atomic Spectra from Four-Dimensional Yang--Mills Topology* | HAL: https://hal.science/hal-05897175 | [PDF](papers/E2/E2-XII/E2-XII_Unified_Atom.pdf) | [SM](papers/E2/E2-XII/E2-XII_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_XII_UnifiedAtom` (22 `#ax`)
+  - Core result: Excludes single-scale leptonic solitons via joint Schwinger + dipolar Bhabha bounds (1.795e-79 at LEP), sets 4D EFT decoupling at Lambda_spec = 5.302e11 GeV, and computes 100% solitonic Dirac atoms (e-H, mu-H total -4.10 meV, mu-208Pb -0.54%).
+  - Open frontier: Vector-meson dressing of r_E^p (0.890 vs 0.841 fm).
+- **E2-XIII** — *Peter--Weyl Gauge Matching, Proton Stability, and Flavor Bounds from Nonlinear SU(2) Yang--Mills* | HAL: https://hal.science/hal-05897174 | [PDF](papers/E2/E2-XIII/E2-XIII_SM_Closure.pdf) | [SM](papers/E2/E2-XIII/E2-XIII_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_XIII_SMClosure` (30 `#ax`)
+  - Core result: Matches all 2-loop SM gauge couplings at Lambda_spec = 5.302e11 GeV via pure-SU(2) Peter-Weyl weights (12 bosons, 0 leptoquarks, Gamma_dim6^p = 0), proves coupled 2L Higgs stability (148/300), establishes a 3-regime flux phase theorem (M* = 3), and quantifies T^2 quark fine-tuning (Delta_BG = 706-6773).
+  - Open frontier: T^2 surrogate and quark fine-tuning directly addressed in E2-XIV.
+- **E2-XIV** — *Flavor and CP Violation in Strictly Four Dimensions: Modular No-Go Theorems and Collective Hopf-Sphere Unification* | HAL: https://hal.science/hal-05928423 | [PDF](papers/E2/E2-XIV/E2-XIV_FourD_Flavor_Hopf.pdf) | [SM](papers/E2/E2-XIV/E2-XIV_SM.pdf) | Lean 4: `E2_Emergence/articles/E2_XIV_FlavorHopfUnification` (37 `#ax`)
+  - Core result: Audits three strictly 4D non-SUSY flavor branches at Lambda_spec = 5.302e11 GeV: Klein CP-boundary obstruction (Theorem 1), parity-protected S_4 LR universal seesaw (Branch I), minimal A_4/2T near omega (Branch II), and strictly 4D collective Hopf-sphere S^2_UV = SU(2)/U(1) unification (Branch III: H_0 tetrahedron chi^2_8 = 5.11/1.28, 14-obs chi^2_14 = 0.445, exploratory 16-obs y_0 = 0.977 at chi^2_16 = 18.70).
+  - Open frontier: Branch III Strong CP (bar_theta = -2.07 rad, axion req.), 6-edge Yukawa origin, N_g = 3 input.

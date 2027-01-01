@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "The Two-Level Structural Architecture: Foundation (E1) and Emergence (E2) Preprint Archive"
+message: "If you cite this research programme, please cite the individual HAL preprints listed in programme_index.json."
+type: dataset
+authors:
+  - family-names: "Déchery"
+    given-names: "Fabien"
+    orcid: "https://orcid.org/0009-0004-3609-4683"
+    affiliation: "Cognitive Atlas (Independent Research Lab), France"
+version: "1.0.0"
+date-released: "2027-01-01"
+license: "CC-BY-NC-ND-4.0"
+repository-code: "https://github.com/Cognitive-Atlas/tetralogy-papers"
+keywords:
+  - "foundations of quantum mechanics"
+  - "chiral quark-soliton model"
+  - "Yang-Mills mass gap"
+  - "nuclear structure"
+  - "four-dimensional flavor physics"
+  - "Lean 4 formal verification"

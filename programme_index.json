@@ -1,0 +1,611 @@
+{
+  "programme": "Cognitive Atlas — Foundation (E1) and Emergence (E2) Core Archive",
+  "version": "1.0.0",
+  "release_date": "2027-01-01",
+  "author": {
+    "name": "Fabien Déchery",
+    "orcid": "0009-0004-3609-4683",
+    "affiliation": "Cognitive Atlas (Independent Research Lab), France",
+    "email": "fabien.dechery@cognitive-atlas.com"
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "repositories": {
+    "papers": "https://github.com/Cognitive-Atlas/tetralogy-papers",
+    "lean4_tier_a": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+    "lean4_tier_b_mass_gap": "https://github.com/Cognitive-Atlas/yang-mills-mass-gap-lean4",
+    "nuclear_dataset": "https://github.com/Cognitive-Atlas/nuclear-soliton-chart"
+  },
+  "counts": {
+    "articles": 21,
+    "e1_articles": 6,
+    "e2_articles": 15,
+    "pdf_files": 37,
+    "total_pdf_bytes": 37798475,
+    "lean4_total_modules": 190,
+    "lean4_total_non_blank_lines": 25889,
+    "lean4_total_thm_lem": 984,
+    "lean4_total_print_axioms": 601,
+    "lean4_sorry": 0
+  },
+  "articles": [
+    {
+      "id": "E1-I",
+      "series": "E1",
+      "act": "Act I — Elimination & Specification",
+      "title": "The Objectivity Triad — A Structural Replacement for the Classical Template",
+      "hal_id": "hal-05854378",
+      "hal_url": "https://hal.science/hal-05854378",
+      "pdfs": [
+        {
+          "path": "papers/E1/E1-I/E1-I_Objectivity_Triad.pdf",
+          "bytes": 196994,
+          "pages": 31,
+          "sha256": "bdb820faaec8b2e202f3201140dd44d29d83d9dfd0b435def0eaf8a0be0a9adc"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E1_Foundations/articles/E1_I_ObjectivityTriad",
+        "print_axioms": 26
+      },
+      "summary": "Replaces the post-Bell classical template with three mutually constraining axioms (Non-Separability, Representation Invariance, Manifestational Objectivity).",
+      "open_frontier": "Dynamical mechanism for localization deferred to E1-II; operational QFT axioms to E1-III."
+    },
+    {
+      "id": "E1-II",
+      "series": "E1",
+      "act": "Act I — Elimination & Specification",
+      "title": "From Robustness to Stabilization: Why the Physical World Requires Nonlinear Dynamics",
+      "hal_id": "hal-05854377",
+      "hal_url": "https://hal.science/hal-05854377",
+      "pdfs": [
+        {
+          "path": "papers/E1/E1-II/E1-II_Structural_Stability.pdf",
+          "bytes": 183036,
+          "pages": 25,
+          "sha256": "142f1bc6810a497a8534b989bb428e8101c7de62c874126b1797515657af85fa"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E1_Foundations/articles/E1_II_StructuralStability",
+        "print_axioms": 27
+      },
+      "summary": "Proves via the RAGE scattering theorem that linear wave equations on unbounded R^d cannot sustain localized robust structures, selecting nonlinear self-trapping.",
+      "open_frontier": "Explicit 23-family classification deferred to E2-0; smooth 3+1D Double Solution to E1-VI."
+    },
+    {
+      "id": "E1-III",
+      "series": "E1",
+      "act": "Act II — Substrate & Syntaxes",
+      "title": "Ontological Constraints on Epistemic Syntax: How Bounded Physical Access Shapes Quantum and Relativistic Axioms",
+      "hal_id": "hal-05854375",
+      "hal_url": "https://hal.science/hal-05854375",
+      "pdfs": [
+        {
+          "path": "papers/E1/E1-III/E1-III_Wightman_From_Axioms.pdf",
+          "bytes": 257955,
+          "pages": 40,
+          "sha256": "eae232fc83238687aca21eeb79cdb9161d18a8fae45d8a4539fcd4dd9139f513"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E1_Foundations/articles/E1_III_ProbeAxioms",
+        "print_axioms": 31
+      },
+      "summary": "Organizes six descriptive registers into a partial order and constrains 14 core quantum and relativistic properties (Wightman W1-W6, Haag-Kastler nets) from bounded probe access.",
+      "open_frontier": "Explicitly separates operational syntax closure from dynamical postulates (curvature, Yang-Mills gap)."
+    },
+    {
+      "id": "E1-IV",
+      "series": "E1",
+      "act": "Act II — Substrate & Syntaxes",
+      "title": "Screening as Syntactic Limitation: Nine Puzzles of Quantum Mechanics from a Single Hilbert-Space Constraint",
+      "hal_id": "hal-05855760",
+      "hal_url": "https://hal.science/hal-05855760",
+      "pdfs": [
+        {
+          "path": "papers/E1/E1-IV/E1-IV_Screening_Nine_Phenomena.pdf",
+          "bytes": 220240,
+          "pages": 31,
+          "sha256": "1555e71ff5b45f4e7100f4a14dcbc092e26d028d8426c5df36c9231ce4694f4d"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E1_Foundations/articles/E1_IV_Screening",
+        "print_axioms": 24
+      },
+      "summary": "Formalizes spectral screening Pi: G -> D, deriving Hilbert-space linearity as an operational theorem and mapping nine foundational quantum puzzles to syntactic limitation.",
+      "open_frontier": "Quantitative proper-time truncation anatomy developed in E2-VIII."
+    },
+    {
+      "id": "E1-V",
+      "series": "E1",
+      "act": "Act III — Dual-Axis Dissolution",
+      "title": "The Incompatibility of Quantum and Gravitational Formalisms: Why Quantum Gravity is a Category Error",
+      "hal_id": "hal-05857958",
+      "hal_url": "https://hal.science/hal-05857958",
+      "pdfs": [
+        {
+          "path": "papers/E1/E1-V/E1-V_QG_Category_Error.pdf",
+          "bytes": 778873,
+          "pages": 33,
+          "sha256": "75d7c6ec1f0b5e47e62b75500c47dad829f5e7a7df6ded87198bb476a55fb338"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E1_Foundations/articles/E1_V_QGCategoryError",
+        "print_axioms": 18
+      },
+      "summary": "Diagnoses non-perturbative closed-bulk operator quantization of the metric as a category error, separating mode-resolved Hilbert screening from collective metric transmission and predicting zero leading-order photon dispersion (xi_1 = xi_2 = 0).",
+      "open_frontier": "Consistent with perturbative fixed-background O(hbar G) EFT; macroscopic gravity dynamics lie outside E1."
+    },
+    {
+      "id": "E1-VI",
+      "series": "E1",
+      "act": "Act III — Dual-Axis Dissolution",
+      "title": "A Solitonic Architecture for de Broglie's Double Solution: The Self-Consistent Soliton as Physical u-Wave",
+      "hal_id": "hal-05858028",
+      "hal_url": "https://hal.science/hal-05858028",
+      "pdfs": [
+        {
+          "path": "papers/E1/E1-VI/E1-VI_Double_Solution.pdf",
+          "bytes": 1500558,
+          "pages": 39,
+          "sha256": "78a8b299a906b088a5227c29a5ef8cb4167049123c1248b5361c916f1aa02436"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E1_Foundations/articles/E1_VI_DoubleSolution",
+        "print_axioms": 21
+      },
+      "summary": "Constructs de Broglie's Double Solution in smooth C^infty UV-bounded (3+1)D Soler and Skyrme models (Phase Harmony, virial mass-gap identity, BdG stability; 9/11 criteria demonstrated).",
+      "open_frontier": "(3+1)D Born equilibration and nonlocal Bell violation (S > 2) remain open."
+    },
+    {
+      "id": "E2-0",
+      "series": "E2",
+      "act": "Act I — Topological Stabilization",
+      "title": "Structural Stabilization and Spectral Truncation in Nonlinear Wave Models",
+      "hal_id": "hal-05787457",
+      "hal_url": "https://hal.science/hal-05787457",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-0/E2-0_Structural_Stabilization.pdf",
+          "bytes": 1795572,
+          "pages": 25,
+          "sha256": "fbe9ebf8797807531ea0ac60ced15fa45d658efe027ec9d16eea4ba978df7358"
+        },
+        {
+          "path": "papers/E2/E2-0/E2-0_SM.pdf",
+          "bytes": 172595,
+          "pages": 19,
+          "sha256": "d4f88db0426e943374bee254a2c3f58f7865923020c8b9b6605ac1295ac6f497"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_0_StructuralStabilization",
+        "print_axioms": 14
+      },
+      "summary": "Establishes the analytic (1+1)D Soler spectral-truncation theorem (separating frozen H_op from BdG L_+-) and classifies 23 relativistic field-theory families.",
+      "open_frontier": "Extension from (1+1)D proof-of-concept to (3+1)D baryons handled in E2-I..IV."
+    },
+    {
+      "id": "E2-I",
+      "series": "E2",
+      "act": "Act I — Topological Stabilization",
+      "title": "Spectral Emergence from Topological Solitons: A Unified Equivariant Quantization Framework for Flavor and Isospin Multiplets",
+      "hal_id": "hal-05751208",
+      "hal_url": "https://hal.science/hal-05751208",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-I/E2-I_Spectral_Emergence.pdf",
+          "bytes": 795954,
+          "pages": 25,
+          "sha256": "19af84ad18b01b3ebe3cee9abd6ead7c2d3529cf3f3d497a55be2552334bef29"
+        },
+        {
+          "path": "papers/E2/E2-I/E2-I_SM.pdf",
+          "bytes": 167816,
+          "pages": 19,
+          "sha256": "282a2326e847ee1f92b4f898dd2672e215f32b4475e459a6a7a1cbeb989cae53"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_I_SpectralEmergence",
+        "print_axioms": 14
+      },
+      "summary": "Applies chi_FR-equivariant quantization on moduli spaces M_B (B = 1..4), identifies global U(1)_EM with the Hopf fibration (Q = I_3 + B/2), and derives WZW zero-triality.",
+      "open_frontier": "Moduli topology filters global multiplets; local gauge dynamics derived in E2-V."
+    },
+    {
+      "id": "E2-II",
+      "series": "E2",
+      "act": "Act I — Topological Stabilization",
+      "title": "Emergent Chirality from Radiative Pseudoscalar Generation in Nonlinear Spinor Solitons",
+      "hal_id": "hal-05751216",
+      "hal_url": "https://hal.science/hal-05751216",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-II/E2-II_Emergent_Chirality.pdf",
+          "bytes": 949991,
+          "pages": 20,
+          "sha256": "6ccd8f4f1d7ea332de8c906d31b015820e99c21fe606cb911ede904dd681a222"
+        },
+        {
+          "path": "papers/E2/E2-II/E2-II_SM.pdf",
+          "bytes": 126176,
+          "pages": 15,
+          "sha256": "412950eea00889a6eee76f6c27a2f121b2c502d5abedcb65abfeeaad6fa3bf79"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_II_EmergentChirality",
+        "print_axioms": 12
+      },
+      "summary": "Proves vanishing Callias index in even Soler wells via Prufer angles and demonstrates radiative O(2) chiral-circle generation in large-N NJL_2.",
+      "open_frontier": "3+1D chiral soliton observables computed in E2-III."
+    },
+    {
+      "id": "E2-III",
+      "series": "E2",
+      "act": "Act II — Spectral Emergence (B = 1)",
+      "title": "Baryon Observables as Projections of a Single Heat Kernel",
+      "hal_id": "hal-05751221",
+      "hal_url": "https://hal.science/hal-05751221",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-III/E2-III_Baryon_Observables.pdf",
+          "bytes": 1099440,
+          "pages": 25,
+          "sha256": "da63556abb2c7c268a1d0170afa58c5144b1eb7306811e51a1d0f1da5779a6d6"
+        },
+        {
+          "path": "papers/E2/E2-III/E2-III_SM.pdf",
+          "bytes": 240205,
+          "pages": 30,
+          "sha256": "ceb6dc0d8fe74e9461e7add46f5d7c50a0af29cfa173ef905500399c0c62e808"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_III_BaryonObservables",
+        "print_axioms": 11
+      },
+      "summary": "Computes B = 1 baryon observables from the full Dirac heat kernel on canonical purely fermionic Phi_sol(362) (E_stat = 0, Lambda_QCD only: M_N^CM = 967.74 MeV, r_M^p = 0.849 fm).",
+      "open_frontier": "Exposes ordered UV-to-IR deficit hierarchy analyzed further in E2-VIII."
+    },
+    {
+      "id": "E2-IV",
+      "series": "E2",
+      "act": "Act II — Spectral Emergence (B = 1)",
+      "title": "Self-Consistency of the Chiral Soliton: The Heat Kernel Constrains the Lagrangian",
+      "hal_id": "hal-05787614",
+      "hal_url": "https://hal.science/hal-05787614",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-IV/E2-IV_Self_Consistency.pdf",
+          "bytes": 1355116,
+          "pages": 22,
+          "sha256": "7c32e9c107f9438902a2f26eb2ff2001f917946303e1e2052fe14779637c006a"
+        },
+        {
+          "path": "papers/E2/E2-IV/E2-IV_SM.pdf",
+          "bytes": 133794,
+          "pages": 13,
+          "sha256": "5e89d0f72073f7ab31df4660df8eb4fdd2c8da27715eea069cb10a0207ea7c74"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_IV_SelfConsistency",
+        "print_axioms": 10
+      },
+      "summary": "Solves the inverse spectral problem on Phi_sol(362): 6/6 full-sea Anderson Type-II convergence to a unique fixed point (max d_L2 = 2.68e-4) and full 10/10 SVD quotient rank (kappa = 8,069).",
+      "open_frontier": "Physical-m_pi vector-meson stabilization remains an open multi-body frontier."
+    },
+    {
+      "id": "E2-V",
+      "series": "E2",
+      "act": "Act III — Emergent Gauge Theory & Mass Gap",
+      "title": "From Spectrum to Action: How the Heat Kernel Generates the Standard Model",
+      "hal_id": "hal-05793301",
+      "hal_url": "https://hal.science/hal-05793301",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-V/E2-V_Emergent_Lagrangian.pdf",
+          "bytes": 1347543,
+          "pages": 28,
+          "sha256": "ac193b87a536831cd7fe6a0b04fd343ea29ff42c5fe1aa641b72901662181772"
+        },
+        {
+          "path": "papers/E2/E2-V/E2-V_SM.pdf",
+          "bytes": 254951,
+          "pages": 36,
+          "sha256": "32d5fe4189faa9d8228f31d0af73dee4ef27b81aaa6d269b35bf3fcb44a8f6e6"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_V_EmergentLagrangian",
+        "print_axioms": 13
+      },
+      "summary": "Constructs the double spectral action over moduli space and proper time, deriving A_F = C + H + M_3(C) (KO-dimension 6, N_c = 3 input), e_PT(4pi^2) = 6.4143, and WZW Gamma = 3.",
+      "open_frontier": "Three-stage Higgs mass audit is conditional on singlet portal lambda_Hsigma*."
+    },
+    {
+      "id": "E2-VI-A",
+      "series": "E2",
+      "act": "Act III — Emergent Gauge Theory & Mass Gap",
+      "title": "Spectral Mass Gap in Self-Consistent Soliton Backgrounds: Emergence, Classification and Spectral Truncation",
+      "hal_id": "hal-05793310",
+      "hal_url": "https://hal.science/hal-05793310",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-VI-A/E2-VI_Mass_Gap.pdf",
+          "bytes": 1781634,
+          "pages": 51,
+          "sha256": "fcc62bc42f9e7737a59963c3e68a2ba777e653cfe1ce2da04a9d29560632c0e5"
+        },
+        {
+          "path": "papers/E2/E2-VI-A/E2-VI_SM.pdf",
+          "bytes": 276681,
+          "pages": 40,
+          "sha256": "698a15351ab4639d1af7fb873e3aa5012cf2bb41e8f4a121d41ce900ef8d3fe3"
+        },
+        {
+          "path": "papers/E2/E2-VI-A/E2-VI_SM2_Lean.pdf",
+          "bytes": 239751,
+          "pages": 38,
+          "sha256": "8019845fa067080d64f67d0c5f11a18771f89bbb982f99955a0918a1f3d5c010"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/yang-mills-mass-gap-lean4",
+        "package": "SpectralGap",
+        "print_axioms": 142
+      },
+      "summary": "Proves an unconditional soliton valence gap (Theorem 1), a conditional 4D Wightman Yang-Mills mass-gap theorem under isolated IR hypotheses (H_cont, H_vec, H_ps) (Theorem 2), and an 8/8 model taxonomy (61 Mathlib Lean 4 modules, 11 isolated custom axioms, 0 sorry).",
+      "open_frontier": "Unconditional continuum Yang-Mills closure of (H_cont, H_vec, H_ps) remains explicitly open."
+    },
+    {
+      "id": "E2-VII",
+      "series": "E2",
+      "act": "Act IV — The Physical Nucleon",
+      "title": "Nucleon and Antinucleon Identity and Asymmetry from Emergent Isorotation: CPT Spectral Anatomy of the Chiral Soliton",
+      "hal_id": "hal-05793312",
+      "hal_url": "https://hal.science/hal-05793312",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-VII/E2-VII_Nucleon_Identity.pdf",
+          "bytes": 491830,
+          "pages": 25,
+          "sha256": "1bcb0735d4b64be47799549d46b58b81815d76fa9abac29dcd7698ad5a445a8b"
+        },
+        {
+          "path": "papers/E2/E2-VII/E2-VII_SM.pdf",
+          "bytes": 2011460,
+          "pages": 28,
+          "sha256": "4828bf81dba11bcb8100688ab966508311c77087a7b8645007ccb89eb5638e96"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_VII_NucleonIdentity",
+        "print_axioms": 11
+      },
+      "summary": "Derives proton stability on canonical Phi_sol(362) (delta M_total = +0.263 MeV > 0, tau_beta = 1020.8 s) and proves exact 6-channel unitary B(-1,+1) CPT involution (r = 1.000000).",
+      "open_frontier": "Cottingham electromagnetic shift uses external central input (-0.76 MeV)."
+    },
+    {
+      "id": "E2-VIII",
+      "series": "E2",
+      "act": "Act IV — The Physical Nucleon",
+      "title": "Spectral Truncation Anatomy of the Heat Kernel: From One-Body Projections to Multi-Body Spectral Content",
+      "hal_id": "hal-05841411",
+      "hal_url": "https://hal.science/hal-05841411",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-VIII/E2-VIII_Spectral_Truncation_Anatomy.pdf",
+          "bytes": 463226,
+          "pages": 34,
+          "sha256": "bb4658d9aca438df5b99a0704d6cb8a6afa4ab37203abfec227022f811baf8d4"
+        },
+        {
+          "path": "papers/E2/E2-VIII/E2-VIII_SM.pdf",
+          "bytes": 2241334,
+          "pages": 54,
+          "sha256": "5350dc20077e25a87f6d3fc0b7234808f37be5f40d6a363f436b24af9ca37b8f"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_VIII_ScreeningAnatomy",
+        "print_axioms": 10
+      },
+      "summary": "Establishes statistically significant UV->IR proper-time ordering on Phi_sol(362) (rho_9 = +0.717, rho_10,+B = +0.794, p = 0.006), a strictly positive-definite 8-mode sea-dressed Hessian (0 tachyons), and exact Wigner-Eckart O(Omega^0) = 0 separation.",
+      "open_frontier": "Multi-body Class C/D mesonic corrections deferred to Act V."
+    },
+    {
+      "id": "E2-IX",
+      "series": "E2",
+      "act": "Act V — Yang-Mills Flow & Finite Nuclei",
+      "title": "From Yang--Mills Gradient Flow to Chiral Solitons: Koopman Linearization and Multi-Scale Spectral Emergence",
+      "hal_id": "hal-05900992",
+      "hal_url": "https://hal.science/hal-05900992",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-IX/E2-IX_YM_Unification.pdf",
+          "bytes": 1408730,
+          "pages": 26,
+          "sha256": "5df7b409eeed895146d46e75f0e27d961f06313f3ff23f8f43e8138623a55336"
+        },
+        {
+          "path": "papers/E2/E2-IX/E2-IX_SM.pdf",
+          "bytes": 250278,
+          "pages": 27,
+          "sha256": "0bda5c621eb8db97b253e75207098131d17abb11b2852aa528656e7770581abe"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_IX_YMUnification",
+        "print_axioms": 20
+      },
+      "summary": "Lifts K(tau) onto pure N_f = 0 Yang-Mills gradient flow (b_2 ~ S_YM, nonlocal BPST f_pi = 93.82 MeV, variational concavity d_QMC = 0) and introduces contractive Koopman-Gutzwiller linearization.",
+      "open_frontier": "Full non-perturbative multi-instanton liquid beyond Q = 2 remains open."
+    },
+    {
+      "id": "E2-X",
+      "series": "E2",
+      "act": "Act V — Yang-Mills Flow & Finite Nuclei",
+      "title": "Multi-Baryon Solitons: Atiyah--Hitchin Moduli, Nucleon--Nucleon Dynamics, and Dense Nuclear Matter",
+      "hal_id": "hal-05900993",
+      "hal_url": "https://hal.science/hal-05900993",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-X/E2-X_Multi_Baryon.pdf",
+          "bytes": 2272603,
+          "pages": 43,
+          "sha256": "33c26451c1d59be5695af22ce809dd302f9a9bc93ea001526a217cff142a6a6f"
+        },
+        {
+          "path": "papers/E2/E2-X/E2-X_SM.pdf",
+          "bytes": 446909,
+          "pages": 53,
+          "sha256": "6101892825d16851f50da2160868039fe34bbb67be1bfe9df74188498bbb04c1"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_X_MultiBaryon",
+        "print_axioms": 39
+      },
+      "summary": "Propagates locked zero-fit BTIR_280 v4 across B = 2..4 (E_d = -3.487 MeV, 9-ch PWA93 MAE 3.50/4.78 deg, 4He = -35.744 MeV), exact-Sigma_S saturation (0.1518/-16.17/275.9), HK crossing n_1/2 = 0.239 fm^-3, and causal TOV EOS (R_1.4 = 12.21 km, M_max = 2.350 M_sun).",
+      "open_frontier": "Residual B=1 truncation on E_d/a_s and explicit 3N SRG for 3H/4He."
+    },
+    {
+      "id": "E2-XI",
+      "series": "E2",
+      "act": "Act V — Yang-Mills Flow & Finite Nuclei",
+      "title": "Global Nuclear Structure from a Single-Scale Chiral-Soliton Interaction",
+      "hal_id": "hal-05900994",
+      "hal_url": "https://hal.science/hal-05900994",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-XI/E2-XI_Nuclear_Structure.pdf",
+          "bytes": 5402431,
+          "pages": 44,
+          "sha256": "6970e78cca42d194c681b8b50a28ab480cfc12beae4c6a327ee0cfb718738996"
+        },
+        {
+          "path": "papers/E2/E2-XI/E2-XI_SM.pdf",
+          "bytes": 994862,
+          "pages": 79,
+          "sha256": "ba91eba6d8a725ba818990c21ab8555d127c5c091c9cd68d2e8ef48c0178fcd7"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_XI_NuclearStructure",
+        "print_axioms": 47
+      },
+      "summary": "Computes a 706 even-even + 116 odd-A + 24 odd-odd 2D Dirac-HFB chart on locked BTIR_280 v4 (RMSE B_tot = 6.68 MeV, B/A = 114.0 keV/A [22.5 for A>=220], r_ch = 0.0406 fm, 8/8 blind ph-RPA GS, 3D 240Pu fission +7.56 MeV); paired with open dataset nuclear-soliton-chart.",
+      "open_frontier": "Light nuclei (12 <= A < 60), 56/78Ni softness, and 26O drip line."
+    },
+    {
+      "id": "E2-XII",
+      "series": "E2",
+      "act": "Act VI — Atoms, Gauge Matching & 4D Flavor",
+      "title": "Point-Like Leptons and Solitonic Atomic Spectra from Four-Dimensional Yang--Mills Topology",
+      "hal_id": "hal-05897175",
+      "hal_url": "https://hal.science/hal-05897175",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-XII/E2-XII_Unified_Atom.pdf",
+          "bytes": 1914309,
+          "pages": 31,
+          "sha256": "752c9da717cb135887e4072514f5a2ffd1b3b228371f44209685fa3088921506"
+        },
+        {
+          "path": "papers/E2/E2-XII/E2-XII_SM.pdf",
+          "bytes": 182643,
+          "pages": 15,
+          "sha256": "5e6090afbf8f4cc19051c7c0858afb374915a2bc264a97a9ebd1f3f14f726b6f"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_XII_UnifiedAtom",
+        "print_axioms": 22
+      },
+      "summary": "Excludes single-scale leptonic solitons via joint Schwinger + dipolar Bhabha bounds (1.795e-79 at LEP), sets 4D EFT decoupling at Lambda_spec = 5.302e11 GeV, and computes 100% solitonic Dirac atoms (e-H, mu-H total -4.10 meV, mu-208Pb -0.54%).",
+      "open_frontier": "Vector-meson dressing of r_E^p (0.890 vs 0.841 fm)."
+    },
+    {
+      "id": "E2-XIII",
+      "series": "E2",
+      "act": "Act VI — Atoms, Gauge Matching & 4D Flavor",
+      "title": "Peter--Weyl Gauge Matching, Proton Stability, and Flavor Bounds from Nonlinear SU(2) Yang--Mills",
+      "hal_id": "hal-05897174",
+      "hal_url": "https://hal.science/hal-05897174",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-XIII/E2-XIII_SM_Closure.pdf",
+          "bytes": 2224811,
+          "pages": 35,
+          "sha256": "2ea9593eb782b82c00b5b3ccb0515a244c3264ffe6dc04470fbdbcf26f8186c7"
+        },
+        {
+          "path": "papers/E2/E2-XIII/E2-XIII_SM.pdf",
+          "bytes": 183126,
+          "pages": 16,
+          "sha256": "d9a99a1edbf6e8cc1514b022643c5a4a1130879644572df867c405793d4ce152"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_XIII_SMClosure",
+        "print_axioms": 30
+      },
+      "summary": "Matches all 2-loop SM gauge couplings at Lambda_spec = 5.302e11 GeV via pure-SU(2) Peter-Weyl weights (12 bosons, 0 leptoquarks, Gamma_dim6^p = 0), proves coupled 2L Higgs stability (148/300), establishes a 3-regime flux phase theorem (M* = 3), and quantifies T^2 quark fine-tuning (Delta_BG = 706-6773).",
+      "open_frontier": "T^2 surrogate and quark fine-tuning directly addressed in E2-XIV."
+    },
+    {
+      "id": "E2-XIV",
+      "series": "E2",
+      "act": "Act VI — Atoms, Gauge Matching & 4D Flavor",
+      "title": "Flavor and CP Violation in Strictly Four Dimensions: Modular No-Go Theorems and Collective Hopf-Sphere Unification",
+      "hal_id": "hal-05928423",
+      "hal_url": "https://hal.science/hal-05928423",
+      "pdfs": [
+        {
+          "path": "papers/E2/E2-XIV/E2-XIV_FourD_Flavor_Hopf.pdf",
+          "bytes": 2778883,
+          "pages": 37,
+          "sha256": "c6d87d16cb61a192df7f86dd033822297bcd8b6e52ee341702a7ba5200a2ca10"
+        },
+        {
+          "path": "papers/E2/E2-XIV/E2-XIV_SM.pdf",
+          "bytes": 656165,
+          "pages": 11,
+          "sha256": "d623e4d0069c52cfb0084535b00ff630c08aaca680ebadc481fcc19521bdd437"
+        }
+      ],
+      "lean4": {
+        "repository": "https://github.com/Cognitive-Atlas/tetralogy-lean4",
+        "package": "E2_Emergence/articles/E2_XIV_FlavorHopfUnification",
+        "print_axioms": 37
+      },
+      "summary": "Audits three strictly 4D non-SUSY flavor branches at Lambda_spec = 5.302e11 GeV: Klein CP-boundary obstruction (Theorem 1), parity-protected S_4 LR universal seesaw (Branch I), minimal A_4/2T near omega (Branch II), and strictly 4D collective Hopf-sphere S^2_UV = SU(2)/U(1) unification (Branch III: H_0 tetrahedron chi^2_8 = 5.11/1.28, 14-obs chi^2_14 = 0.445, exploratory 16-obs y_0 = 0.977 at chi^2_16 = 18.70).",
+      "open_frontier": "Branch III Strong CP (bar_theta = -2.07 rad, axion req.), 6-edge Yukawa origin, N_g = 3 input."
+    }
+  ]
+}
