@@ -607,5 +607,6 @@
       "summary": "Audits three strictly 4D non-SUSY flavor branches at Lambda_spec = 5.302e11 GeV: Klein CP-boundary obstruction (Theorem 1), parity-protected S_4 LR universal seesaw (Branch I), minimal A_4/2T near omega (Branch II), and strictly 4D collective Hopf-sphere S^2_UV = SU(2)/U(1) unification (Branch III: H_0 tetrahedron chi^2_8 = 5.11/1.28, 14-obs chi^2_14 = 0.445, exploratory 16-obs y_0 = 0.977 at chi^2_16 = 18.70).",
       "open_frontier": "Branch III Strong CP (bar_theta = -2.07 rad, axion req.), 6-edge Yukawa origin, N_g = 3 input."
     }
-  ]
+  ],
+  "release": "v1.0.1"
 }
